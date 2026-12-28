@@ -25,7 +25,7 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 <main><div class="w">
 <div class="card" id="tr">
 <h1>SnapFit Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<div class="meta">Son güncelleme: 28 Aralık 2026 · Uygulama: SnapFit: AI Kalori Sayacı (iOS)<br><span class="lang">English version <a href="#en">below</a>.</span></div>
+<div class="meta">Son güncelleme: 28 Aralık 2026 · Uygulama: SnapFit: AI Kalori Sayacı (iOS ve Android)<br><span class="lang">English version <a href="#en">below</a>.</span></div>
 
 <div class="box"><b>Kısaca:</b> Hesap yok. Öğün kayıtların, fotoğrafların ve sağlık bilgilerin <b>cihazında</b> kalır. Analiz için yalnızca senin gönderdiğin fotoğraf/metin işlenir ve saklanmaz. Reklam ve takip yok. Kullanım analitiği <b>sadece onay verirsen</b> ve kimliğine bağlanmadan toplanır; Apple Sağlık verilerin hiçbir zaman cihazından çıkmaz.</div>
 
@@ -48,16 +48,17 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 <h2>3. Yapay zekâ analizi</h2>
 <p>Bir fotoğrafı, etiketi veya açıklamayı analiz ettirdiğinde içerik, kendi Cloudflare sunucumuz (snapfit-ai.snapfit-ali.workers.dev) üzerinden Google'ın Gemini hizmetine iletilir. İlk analizden önce Uygulama bunu açıklar ve <b>iznini ister</b>; iznini Profil &gt; Tercihler'den geri alabilirsin. Sunucumuz içeriği <b>saklamaz</b> ve IP adresini kaydetmez. Kötüye kullanımı önlemek için günlük istek sayısı, rastgele davet kimliğin ve IP adresinin geri döndürülemez özeti (hash) ile en fazla 2 gün tutulur. İçerikle birlikte adın veya kimlik bilgin gönderilmez. Google içeriği kendi <a href="https://ai.google.dev/gemini-api/terms">hizmet koşulları</a> ve <a href="https://policies.google.com/privacy">gizlilik politikası</a> kapsamında işler; Gemini API'nin ücretsiz katmanında Google, gönderilen içeriği ürünlerini geliştirmek için kullanabilir; ücretli katmana geçtiğimizde bu politikayı güncelleriz. Bu nedenle başkalarının yüzünü veya kişisel bilgilerini içeren fotoğraflar gönderme.</p>
 
-<h2>4. Apple Sağlık (HealthKit)</h2>
+<h2>4. Apple Sağlık (HealthKit) ve Health Connect</h2>
 <p>İzin verirsen Uygulama Apple Sağlık'tan adım sayını, aktif enerjini, kilonu, boyunu, doğum tarihini ve biyolojik cinsiyetini <b>okuyabilir</b>; kaydettiğin öğünlerin enerji ve makro besin değerlerini, su miktarını ve kilonu Apple Sağlık'a <b>yazabilir</b>. Hangi verilere izin vereceğini Apple'ın izin ekranında tek tek seçersin ve istediğin zaman iPhone Ayarlar &gt; Sağlık &gt; Veri Erişimi ve Aygıtlar bölümünden değiştirebilirsin.</p>
-<p>Apple Sağlık verileri <b>cihazından çıkmaz</b>; sunucularımıza, yapay zekâ sağlayıcısına veya analitik sistemine gönderilmez; reklam, pazarlama veya veri madenciliği için kullanılmaz ve hiçbir üçüncü kişiyle paylaşılmaz.</p>
+<p><b>Android'de (Health Connect):</b> İzin verirsen Uygulama Health Connect'ten adım sayını, aktif kalorini, kilonu ve boyunu <b>okuyabilir</b>; kaydettiğin öğünlerin beslenme değerlerini, su miktarını ve kilonu Health Connect'e <b>yazabilir</b>. Bu veriler yalnızca günlük kalori hedefini hesaplamak ve kayıtlarını Health Connect ile eşitlemek için kullanılır; arka planda okunmaz. İzinleri istediğin zaman Health Connect ayarlarından değiştirebilir veya geri alabilirsin.</p>
+<p>Apple Sağlık ve Health Connect verileri <b>cihazından çıkmaz</b>; sunucularımıza, yapay zekâ sağlayıcısına veya analitik sistemine gönderilmez; reklam, pazarlama veya veri madenciliği için kullanılmaz ve hiçbir üçüncü kişiyle paylaşılmaz.</p>
 
 <h2>5. Kullanım analitiği (isteğe bağlı)</h2>
 <p>İlk açılışta "SnapFit'i birlikte geliştirelim" ekranında ve Profil &gt; Tercihler &gt; "Kullanım analitiği" anahtarında bu seçenek bulunur. Onay verirsen; uygulamada hangi ekranları açtığın, hangi adımda olduğun, kayıt yöntemi, ödeme ekranı etkileşimleri, yapay zekâ isteğinin süresi ve hata kodu, uygulama sürümü, cihaz modeli, iOS sürümü, dil ve mağaza ülkesi gibi <b>kullanım ve tanılama verileri</b> toplanır. Bu veriler kendi Cloudflare analitik depomuza ve Google Analytics for Firebase'e gönderilir. Onay vermezsen Google Analytics hiç çalışmaz.</p>
 <ul>
 <li>Verilerin, cihazında rastgele üretilen bir kurulum kimliğiyle (Google Analytics'te uygulama örneği kimliği) ilişkilendirilir; bu kimlik adınla, e-postanla, reklam kimliğinle veya Apple hesabınla eşleştirilmez. Reklam kimliği (IDFA) toplanmaz; Google Analytics'te reklam kişiselleştirme ve reklam sinyalleri kapalıdır.</li>
-<li>Kesin kilo, boy, doğum tarihi, yediğin yemeklerin adları, yazdığın metinler, fotoğraflar ve Apple Sağlık verileri analitiğe <b>dahil edilmez</b>.</li>
-<li>IP adresi saklanmaz. Ülke bilgisi App Store mağaza bölgesinden alınır; Google Analytics, yaklaşık konumu (ülke/şehir) belirlemek için IP adresini kullanır ancak saklamaz.</li>
+<li>Kesin kilo, boy, doğum tarihi, yediğin yemeklerin adları, yazdığın metinler, fotoğraflar ve Apple Sağlık/Health Connect verileri analitiğe <b>dahil edilmez</b>.</li>
+<li>IP adresi saklanmaz. Ülke bilgisi App Store/Google Play mağaza bölgesinden alınır; Google Analytics, yaklaşık konumu (ülke/şehir) belirlemek için IP adresini kullanır ancak saklamaz.</li>
 <li>Saklama: ayrıntılı kayıtlar en fazla 3 ay, toplulaştırılmış özetler en fazla 25 ay; kurulum kimliği son kullanımdan 13 ay sonra silinir.</li>
 <li>Onayını istediğin zaman Profil &gt; Tercihler'den geri alabilirsin; geri aldığında kurulum kimliği cihazdan hemen silinir, gönderilmemiş veriler atılır, Google Analytics toplaması durur ve cihazdaki Google Analytics verisi sıfırlanır. Sunucudaki ham kayıtlar kimliğine bağlanamaz ve en geç 3 ay içinde otomatik silinir.</li>
 <li>Onay vermemen Uygulamanın hiçbir özelliğini kısıtlamaz.</li>
@@ -70,10 +71,10 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 <p>Hatırlatma ve deneme bildirimleri cihazında yerel olarak planlanır. Kamera ve fotoğraf arşivi yalnızca senin isteğinle, öğün fotoğrafı çekmek, seçmek veya kaydetmek için kullanılır.</p>
 
 <h2>8. Satın almalar</h2>
-<p>Abonelik ödemeleri Apple tarafından işlenir; kart bilgilerine erişimimiz yoktur.</p>
+<p>Abonelik ödemeleri iPhone'da Apple, Android'de Google Play tarafından işlenir; kart bilgilerine erişimimiz yoktur. Android'de Google Play Faturalandırma kütüphanesi, abonelik hizmetinin çalışması için cihaz modeli, Android sürümü, ülke/dil ve hata kodları gibi sınırlı teknik tanılama bilgilerini Google'a gönderebilir; bu, analitik onayından bağımsızdır ve Google'ın gizlilik politikasına tabidir. Barkod tarama için kullanılan Google ML Kit de cihaz içinde çalışır, ancak benzer teknik performans/tanılama bilgilerini Google'a gönderebilir.</p>
 
 <h2>9. Reklam ve takip</h2>
-<p>Uygulamada reklam yoktur. Seni başka şirketlerin uygulama veya web sitelerinde takip etmeyiz, verilerini veri aracılarıyla paylaşmayız ve reklam kimliği (IDFA) kullanmayız.</p>
+<p>Uygulamada reklam yoktur. Seni başka şirketlerin uygulama veya web sitelerinde takip etmeyiz, verilerini veri aracılarıyla paylaşmayız ve reklam kimliği (iPhone'da IDFA, Android'de reklam kimliği) kullanmayız.</p>
 
 <h2>10. Yurt dışına aktarım</h2>
 <p>Yapay zekâ analizi, analitik ve davet kayıtları için kullandığımız hizmet sağlayıcıları (Cloudflare, Inc. ve Google LLC) yurt dışında bulunabilir. Bu aktarımlar KVKK m.9/4 uyarınca Kişisel Verileri Koruma Kurulu'nca ilan edilen standart sözleşmelere dayanır; standart sözleşmeler imzalandıktan sonra 5 iş günü içinde Kurul'a bildirilir. Arızi durumlarda m.9/6'daki hallerden birine dayanılabilir.</p>
@@ -93,7 +94,7 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 
 <div class="card" id="en">
 <h1>SnapFit Privacy Policy</h1>
-<div class="meta">Last updated: 28 December 2026 · App: SnapFit: AI Calorie Counter (iOS)<br><span class="lang">Türkçe metin için <a href="#tr">yukarıya bakın</a>.</span></div>
+<div class="meta">Last updated: 28 December 2026 · App: SnapFit: AI Calorie Counter (iOS and Android)<br><span class="lang">Türkçe metin için <a href="#tr">yukarıya bakın</a>.</span></div>
 
 <div class="box"><b>In short:</b> No account. Your meal logs, photos and health information stay <b>on your device</b>. Only the photo or text you submit for analysis is processed, and it is not stored. No ads, no tracking. Usage analytics are collected <b>only if you opt in</b> and are not linked to your identity; Apple Health data never leaves your device.</div>
 
@@ -116,16 +117,17 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 <h2>3. AI analysis</h2>
 <p>When you analyse a photo, label or description, the content is passed through our own Cloudflare server (snapfit-ai.snapfit-ali.workers.dev) to Google's Gemini service. Before your first analysis the App explains this and <b>asks for your permission</b>; you can withdraw it in Profile &gt; Preferences. Our server does <b>not store</b> the content or your IP address. To prevent abuse, a daily request count is kept for up to 2 days with your random referral ID and an irreversible hash of your IP address. No name or identifier is sent with the content. Google processes it under its <a href="https://ai.google.dev/gemini-api/terms">terms</a> and <a href="https://policies.google.com/privacy">privacy policy</a>; on the Gemini API free tier, Google may use submitted content to improve its products; we will update this policy when we move to the paid tier. Please do not submit photos showing other people's faces or personal information.</p>
 
-<h2>4. Apple Health (HealthKit)</h2>
+<h2>4. Apple Health (HealthKit) and Health Connect</h2>
 <p>With your permission the App may <b>read</b> your steps, active energy, weight, height, date of birth and biological sex from Apple Health, and <b>write</b> the energy and macronutrients of meals you log, water intake and weight to Apple Health. You choose each data type in Apple's permission sheet and can change it any time in iPhone Settings &gt; Health &gt; Data Access &amp; Devices.</p>
-<p>Apple Health data <b>never leaves your device</b>: it is not sent to our servers, the AI provider or our analytics, is not used for advertising, marketing or data mining, and is not shared with any third party.</p>
+<p><b>On Android (Health Connect):</b> With your permission the App may <b>read</b> your steps, active calories, weight and height from Health Connect, and <b>write</b> the nutrition values of meals you log, water intake and weight to Health Connect. This data is used only to calculate your daily calorie goal and to sync your logs with Health Connect; it is not read in the background. You can change or revoke permissions any time in Health Connect settings.</p>
+<p>Apple Health and Health Connect data <b>never leaves your device</b>: it is not sent to our servers, the AI provider or our analytics, is not used for advertising, marketing or data mining, and is not shared with any third party.</p>
 
 <h2>5. Usage analytics (optional)</h2>
 <p>You can choose this on the "Help us improve SnapFit" screen at first launch and with the Profile &gt; Preferences &gt; "Usage analytics" switch. If you opt in, we collect <b>usage and diagnostic data</b> such as screens opened, onboarding step, logging method, paywall interactions, AI request duration and error codes, app version, device model, iOS version, language and App Store country. This data is sent to our own Cloudflare analytics store and to Google Analytics for Firebase. If you do not opt in, Google Analytics does not run at all.</p>
 <ul>
 <li>It is associated with a random installation ID generated on your device (the app instance ID in Google Analytics) and is not linked to your name, e-mail, advertising ID or Apple Account. The advertising ID (IDFA) is not collected; ad personalisation and ad signals are turned off in Google Analytics.</li>
-<li>Exact weight, height, date of birth, names of foods, text you type, photos and Apple Health data are <b>never included</b>.</li>
-<li>IP addresses are not stored. Country is taken from your App Store storefront; Google Analytics uses the IP address to derive approximate location (country/city) but does not store it.</li>
+<li>Exact weight, height, date of birth, names of foods, text you type, photos and Apple Health/Health Connect data are <b>never included</b>.</li>
+<li>IP addresses are not stored. Country is taken from your App Store/Google Play storefront; Google Analytics uses the IP address to derive approximate location (country/city) but does not store it.</li>
 <li>Retention: detailed events up to 3 months, aggregated summaries up to 25 months; the installation ID is deleted 13 months after last use.</li>
 <li>You can withdraw consent in Profile &gt; Preferences at any time; the installation ID is then deleted from your device immediately, unsent data is discarded, Google Analytics collection stops and its on-device data is reset. Raw server-side events cannot be linked to you and are deleted automatically within 3 months.</li>
 <li>Saying no does not limit any feature.</li>
@@ -138,10 +140,10 @@ a{color:#2E6B4A}footer{text-align:center;color:#8A9096;font-size:13px;padding:0 
 <p>Reminders and trial notifications are scheduled locally on your device. Camera and photo library are used only at your request to take, choose or save meal photos.</p>
 
 <h2>8. Purchases</h2>
-<p>Subscription payments are processed by Apple; we never see your card details.</p>
+<p>Subscription payments are processed by Apple on iPhone and by Google Play on Android; we never see your card details. On Android the Google Play Billing library may send limited technical diagnostics (such as device model, Android version, country/language and error codes) to Google so the subscription service works; this is independent of the analytics consent and governed by Google's privacy policy. Google ML Kit, used for on-device barcode scanning, may also send similar technical performance/diagnostic information to Google.</p>
 
 <h2>9. Advertising and tracking</h2>
-<p>There are no ads. We do not track you across other companies' apps or websites, do not share data with data brokers and do not use the advertising identifier.</p>
+<p>There are no ads. We do not track you across other companies' apps or websites, do not share data with data brokers and do not use the advertising identifier (IDFA on iPhone, advertising ID on Android).</p>
 
 <h2>10. International transfers</h2>
 <p>Our service providers for AI analysis, analytics and referrals (Cloudflare, Inc. and Google LLC) may process data outside Türkiye and the EEA. Transfers rely on standard contractual clauses (KVKK Art. 9(4) and, for EEA users, GDPR Art. 46).</p>
